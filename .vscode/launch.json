@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-VentaAutosApplication<venta-autos>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "idgs15.venta_autos.VentaAutosApplication",
+            "projectName": "venta-autos",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
